@@ -54,7 +54,7 @@ setup(
         "test": [
             "coverage>=5,<6",
             "nose>1.3",
-            "mock==4.0.2",
+            "mock==4.0.3",
             "tox>=3",
         ]
     },
