@@ -52,7 +52,7 @@ setup(
     install_requires=read_rsrc("requirements.txt").split("\n"),
     extras_require={
         "test": [
-            "coverage>=5,<6",
+            "coverage>=7,<8",
             "nose>1.3",
             "mock==4.0.2",
             "tox>=3",
